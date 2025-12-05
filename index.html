@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Ads + Landing Pages for Houston Businesses | Poppy Marketing</title>
+    <meta name="description" content="AI-optimized Google Ads and high-converting landing pages for Houston & Katy consultants. Ads live in 2-3 days.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <style>
+        :root {
+            --primary-blue: #2c5484;
+            --accent-teal: #47a3c2;
+            --purple: #9f7dff;
+            --pink-coral: #ff6b8b;
+            --turquoise: #30d1b0;
+            --dark-purple: #53498c;
+            --white: #ffffff;
+            --light-gray: #f5f7fa;
+            --medium-gray: #888888;
+            --dark-gray: #333333;
+            --gradient-primary: linear-gradient(135deg, #2c5484 0%, #47a3c2 100%);
+            --gradient-accent: linear-gradient(135deg, #9f7dff 0%, #ff6b8b 100%);
+            --shadow-soft: 0 10px 40px -10px rgba(0,0,0,0.1);
+            --shadow-hover: 0 20px 50px -10px rgba(0,0,0,0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient-primary);
+            color: var(--white);
+            padding: 120px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(71,163,194,0.3) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(5px);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 5vw, 56px);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subhead {
+            font-size: clamp(18px, 2vw, 22px);
+            opacity: 0.95;
+            margin-bottom: 32px;
+            font-weight: 400;
+            max-width: 600px;
+        }
+
+        .hero-bullets {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .hero-bullets li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .hero-bullets li i {
+            color: var(--turquoise);
+            font-size: 22px;
+            background: rgba(255,255,255,0.1);
+            padding: 4px;
+            border-radius: 50%;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--pink-coral);
+            color: var(--white);
+            box-shadow: 0 4px 20px rgba(255, 107, 139, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 107, 139, 0.5);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-blue);
+            border-color: var(--white);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* Hero Card Visual */
+        .hero-offer-card {
+            background: var(--white);
+            color: var(--dark-gray);
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: var(--shadow-hover);
+            border: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+        }
+        
+        .hero-offer-card::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -15px;
+            right: 30px;
+            background: var(--accent-teal);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .offer-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .offer-row:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .offer-label h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+            color: var(--primary-blue);
+        }
+        
+        .offer-label p {
+            font-size: 13px;
+            color: var(--medium-gray);
+            line-height: 1.4;
+        }
+
+        .offer-value {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            color: var(--dark-gray);
+            text-align: right;
+        }
+        
+        .offer-total {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .offer-total span {
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        
+        .offer-total .total-price {
+            font-size: 28px;
+            color: var(--pink-coral);
+        }
+
+        /* Skeptic Section (The "Meta Proof") */
+        .skeptic-section {
+            background: var(--white);
+            padding: 80px 0;
+            position: relative;
+        }
+        
+        .skeptic-box {
+            background: #fff;
+            border: 2px solid var(--light-gray);
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 900px;
+            margin: -140px auto 0; /* Overlap Hero */
+            position: relative;
+            z-index: 10;
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+        }
+        
+        .skeptic-box h2 {
+            font-size: 28px;
+            color: var(--dark-gray);
+            margin-bottom: 16px;
+        }
+        
+        .skeptic-box p {
+            font-size: 18px;
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+        
+        .highlight-text {
+            color: var(--primary-blue);
+            font-weight: 700;
+        }
+
+        /* Services Grid */
+        .services-section {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+        
+        .section-header h2 {
+            font-size: 36px;
+            margin-bottom: 16px;
+            color: var(--dark-gray);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            transition: 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-bottom-color: var(--accent-teal);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--light-gray);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        /* Value Prop Section */
+        .value-section {
+            background: #fff;
+            padding: 80px 0;
+        }
+
+        .value-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 16px;
+            padding: 50px;
+            max-width: 900px;
+            margin: 0 auto;
+            border-left: 6px solid var(--accent-teal);
+        }
+
+        .value-math {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .value-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .value-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .value-label {
+            font-size: 14px;
+            color: var(--medium-gray);
+            font-weight: 600;
+        }
+
+        /* Pricing */
+        .pricing-section {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+        
+        .pricing-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto 60px;
+        }
+        
+        .pricing-card {
+            border: 1px solid #eee;
+            border-radius: 20px;
+            padding: 40px;
+            position: relative;
+            background: white;
+        }
+        
+        .pricing-card.highlight {
+            border: 2px solid var(--primary-blue);
+            background: #fcfdff;
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .pricing-header {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .price {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .price small {
+            font-size: 16px;
+            color: var(--medium-gray);
+            font-weight: 400;
+        }
+        
+        .feature-list {
+            margin: 0;
+            padding: 0;
+        }
+
+        .feature-list li {
+            list-style: none;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+        }
+        
+        .feature-list i {
+            color: var(--turquoise);
+            font-size: 20px;
+        }
+
+        .local-badge {
+            display: inline-block;
+            background: #eef2f6;
+            color: var(--primary-blue);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        /* Tier Grid */
+        .tier-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .tier-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px 24px;
+            border: 2px solid #e9ecef;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .tier-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-soft);
+            border-color: var(--accent-teal);
+        }
+
+        .tier-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+        }
+
+        .tier-price {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--dark-gray);
+            font-family: 'Poppins', sans-serif;
+            margin: 15px 0;
+        }
+
+        .tier-price small {
+            font-size: 14px;
+            font-weight: 400;
+            color: var(--medium-gray);
+        }
+
+        .tier-budget {
+            font-size: 13px;
+            color: var(--medium-gray);
+            margin-bottom: 20px;
+            padding: 10px;
+            background: var(--light-gray);
+            border-radius: 8px;
+        }
+
+        .tier-features {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 0 0;
+            text-align: left;
+        }
+
+        .tier-features li {
+            font-size: 14px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .tier-features i {
+            color: var(--turquoise);
+            font-size: 18px;
+            margin-top: 2px;
+        }
+
+        /* FAQ */
+        .faq-section {
+            background: var(--white);
+            padding: 100px 0;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+        
+        .faq-question {
+            padding: 24px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            padding: 0 24px 24px;
+            display: none;
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .faq-item.active .faq-answer { display: block; }
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        /* Helper Classes */
+        .text-center { text-align: center; }
+        .mt-20 { margin-top: 20px; }
+        .mb-30 { margin-bottom: 30px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-offer-card { margin-top: 40px; }
+            .pricing-container { grid-template-columns: 1fr; }
+            .tier-grid { grid-template-columns: 1fr; }
+            .skeptic-box { margin-top: 0; margin-bottom: 40px; padding: 24px; }
+            .hero h1 { font-size: 36px; }
+            .value-box { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="ph ph-rocket-launch"></i>
+                        For Houston, Katy & Sugar Land Businesses
+                    </div>
+                    <h1>Google Ads + Landing Page.<br><span>Done Right.</span></h1>
+                    <p class="hero-subhead">
+                        Professional Google Ads management that actually generates leads. We build your high-converting landing page, launch your campaigns, and optimize daily—so you can focus on closing deals.
+                    </p>
+                    
+                    <ul class="hero-bullets">
+                        <li><i class="ph ph-check"></i> <strong>Custom Landing Page Included:</strong> Stop sending traffic to your homepage.</li>
+                        <li><i class="ph ph-check"></i> <strong>30 Days of Intensive Management:</strong> Daily optimization during the critical learning phase.</li>
+                        <li><i class="ph ph-check"></i> <strong>AI-Powered Testing:</strong> We test 20+ ad variations to find what works fastest.</li>
+                    </ul>
+
+                    <div class="hero-buttons">
+                        <a href="https://www.poppymarketingandconsulting.com/booking-calendar/discovery-consultation" class="btn btn-primary">
+                            <i class="ph ph-calendar-check"></i>
+                            Book Strategy Call
+                        </a>
+                        <a href="tel:9417774933" class="btn btn-outline">
+                            <i class="ph ph-phone"></i>
+                            (941) 777-4933
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Offer Card -->
+                <div class="hero-offer-card">
+                    <div class="offer-row">
+                        <div class="offer-label">
+                            <h4>Google Ads Setup</h4>
+                            <p>Campaign structure, keywords, tracking, ad copy</p>
+                        </div>
+                        <div class="offer-value">$1,200</div>
+                    </div>
+                    <div class="offer-row">
+                        <div class="offer-label">
+                            <h4>Landing Page</h4>
+                            <p>Design, copywriting, hosting, mobile-optimized</p>
+                        </div>
+                        <div class="offer-value">$800</div>
+                    </div>
+                    <div class="offer-row">
+                        <div class="offer-label">
+                            <h4>30-Day Intensive Management</h4>
+                            <p>Daily optimization, A/B testing, reporting</p>
+                        </div>
+                        <div class="offer-value">$500</div>
+                    </div>
+                    
+                    <div class="offer-total">
+                        <span>Complete Launch Package</span>
+                        <span class="total-price">$2,500</span>
+                    </div>
+                    <div style="text-align: center; margin-top: 15px; font-size: 13px; color: #888;">
+                        Ads live in 48-72 hours • Own your assets • No long-term contract
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skeptic / Proof Section -->
+    <section class="skeptic-section">
+        <div class="container">
+            <div class="skeptic-box">
+                <h2>"I tried Google Ads before. It didn't work."</h2>
+                <p>
+                    If you found this page, <span class="highlight-text">Google Ads worked on you.</span>
+                </p>
+                <p>
+                    The problem wasn't the platform. It was the execution. Most agencies send expensive traffic to a confusing homepage with 12 different calls-to-action. We don't do that. We build a dedicated landing page with ONE goal: get the phone to ring. Then we use AI to test what works 10x faster than traditional agencies.
+                </p>
+                <div style="margin-top: 20px; font-weight: 600; color: var(--primary-blue);">
+                    <i class="ph ph-seal-check"></i> Google Ads works when it's done right. This is how we do it right.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-section">
+        <div class="container">
+            <div class="value-box">
+                <h2 style="text-align: center; margin-bottom: 15px;">Here's What You're Actually Getting</h2>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto 30px; color: #555;">
+                    Most Houston businesses spend $1,500-$3,500/month on Google Ads. If you get just <strong>5-10 qualified leads</strong> and close <strong>1-2 deals</strong>, what's that worth to you?
+                </p>
+                
+                <div class="value-math">
+                    <div class="value-item">
+                        <div class="value-number">$5K-$50K</div>
+                        <div class="value-label">Average client value<br>for most Houston service businesses</div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-number">$900</div>
+                        <div class="value-label">Your monthly management fee<br>(typical Growth tier client)</div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-number">5-15x</div>
+                        <div class="value-label">ROI when you land<br>just 1-2 clients per month</div>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 30px; font-size: 16px; color: #666;">
+                    Your management fee is a rounding error compared to the revenue you'll generate. <strong>That's why our pricing scales with your ad spend</strong>—the bigger your budget, the more leads we're managing, and the more attention your account deserves.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>The "Done Right" System</h2>
+                <p>Designed for consultants, coaches, and local services in the Greater Houston area who are serious about growth.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon"><i class="ph ph-layout"></i></div>
+                    <h3>1. The Landing Page</h3>
+                    <p>We don't touch your main website. We build a standalone conversion page with one job: turn visitors into leads. No distractions. No confusion. Just results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="ph ph-robot"></i></div>
+                    <h3>2. AI-Powered Campaign Setup</h3>
+                    <p>We analyze your Houston/Katy competitors, generate 20+ ad variations using AI, and structure campaigns to maximize Quality Score (which means lower cost-per-click).</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="ph ph-chart-line-up"></i></div>
+                    <h3>3. Daily Optimization</h3>
+                    <p>Most agencies check your campaigns once a month. We review daily, cut wasted spend immediately, and double down on what's working. You get weekly reports showing exactly where your money went.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transparent Pricing That Scales With You</h2>
+                <p>Invest in your assets once. Then pay for ongoing optimization based on your ad spend.</p>
+            </div>
+
+            <div class="pricing-container">
+                <!-- Launch Card -->
+                <div class="pricing-card highlight">
+                    <div class="local-badge">PHASE 1: THE LAUNCH</div>
+                    <div class="pricing-header">
+                        <h3>Complete Setup Package</h3>
+                        <p>Everything you need to go live</p>
+                        <div class="price">$2,500 <small>one-time</small></div>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> <strong>Custom Landing Page</strong> (design, copy, hosting)</li>
+                        <li><i class="ph ph-check-circle"></i> <strong>30 Days of Management</strong> (daily optimization included)</li>
+                        <li><i class="ph ph-check-circle"></i> Houston/Katy competitor analysis</li>
+                        <li><i class="ph ph-check-circle"></i> Google Ads account setup + structure</li>
+                        <li><i class="ph ph-check-circle"></i> Conversion tracking (calls, forms, chat)</li>
+                        <li><i class="ph ph-check-circle"></i> AI ad copy generation (20+ variations)</li>
+                        <li><i class="ph ph-check-circle"></i> Weekly performance reports</li>
+                        <li><i class="ph ph-check-circle"></i> You own everything (page, copy, account)</li>
+                    </ul>
+                    <div style="margin-top: 25px; padding: 15px; background: #e8f4f8; border-radius: 8px; font-size: 14px; text-align: center; border-left: 4px solid var(--accent-teal);">
+                        <strong>🚀 Live in 48-72 hours</strong><br>
+                        Most agencies take 2-3 weeks. We move fast.
+                    </div>
+                </div>
+
+                <!-- Management Card -->
+                <div class="pricing-card">
+                    <div class="local-badge">PHASE 2: ONGOING GROWTH</div>
+                    <div class="pricing-header">
+                        <h3>Monthly Management</h3>
+                        <p>Starting Month 2</p>
+                        <div class="price">$600+ <small>/month</small></div>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Daily bid adjustments & optimizations</li>
+                        <li><i class="ph ph-check-circle"></i> Negative keyword management (cut waste)</li>
+                        <li><i class="ph ph-check-circle"></i> Ongoing A/B testing of ad copy</li>
+                        <li><i class="ph ph-check-circle"></i> Weekly performance reports</li>
+                        <li><i class="ph ph-check-circle"></i> Monthly strategy call</li>
+                        <li><i class="ph ph-check-circle"></i> <strong>No long-term contracts</strong> (cancel anytime)</li>
+                    </ul>
+                    <div style="margin-top: 25px; padding: 15px; background: #fff3cd; border-radius: 8px; font-size: 14px; border-left: 4px solid #ffc107;">
+                        <strong>💡 Pricing scales with ad spend</strong><br>
+                        Bigger budgets get more attention. We'll recommend the right tier during your strategy call based on your goals and industry.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier Grid Section -->
+            <div style="margin-top: 60px;">
+                <h3 style="text-align: center; margin-bottom: 15px; font-size: 28px;">Monthly Management Tiers</h3>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto 40px; color: #666;">
+                    Your management fee is based on your monthly ad spend. More budget = more data to analyze = more optimization required. Here's how it breaks down:
+                </p>
+
+                <div class="tier-grid">
+                    <!-- Tier 1 -->
+                    <div class="tier-card">
+                        <div class="tier-name">Starter</div>
+                        <div class="tier-price">$600<small>/mo</small></div>
+                        <div class="tier-budget">Ad spend: $600-$1,500/month</div>
+                        <ul class="tier-features">
+                            <li><i class="ph ph-check"></i> Weekly optimization</li>
+                            <li><i class="ph ph-check"></i> Bi-weekly reporting</li>
+                            <li><i class="ph ph-check"></i> Email support</li>
+                            <li><i class="ph ph-check"></i> 1 monthly call (30min)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tier 2 -->
+                    <div class="tier-card" style="border-color: var(--accent-teal); border-width: 3px;">
+                        <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 12px; font-size: 11px; font-weight: 700; white-space: nowrap;">MOST POPULAR</div>
+                        <div class="tier-name">Growth</div>
+                        <div class="tier-price">$900<small>/mo</small></div>
+                        <div class="tier-budget">Ad spend: $1,501-$3,500/month</div>
+                        <ul class="tier-features">
+                            <li><i class="ph ph-check"></i> <strong>Daily optimization</strong></li>
+                            <li><i class="ph ph-check"></i> Weekly reporting</li>
+                            <li><i class="ph ph-check"></i> Priority support (email + Slack)</li>
+                            <li><i class="ph ph-check"></i> 1 monthly call (60min)</li>
+                            <li><i class="ph ph-check"></i> Quarterly landing page A/B test</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tier 3 -->
+                    <div class="tier-card">
+                        <div class="tier-name">Scale</div>
+                        <div class="tier-price">$1,400<small>/mo</small></div>
+                        <div class="tier-budget">Ad spend: $3,501-$7,500/month</div>
+                        <ul class="tier-features">
+                            <li><i class="ph ph-check"></i> Everything in Growth, plus:</li>
+                            <li><i class="ph ph-check"></i> <strong>2 monthly strategy calls</strong></li>
+                            <li><i class="ph ph-check"></i> Advanced audience targeting</li>
+                            <li><i class="ph ph-check"></i> Competitor campaign monitoring</li>
+                            <li><i class="ph ph-check"></i> Quarterly landing page refresh</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tier 4 -->
+                    <div class="tier-card">
+                        <div class="tier-name">Enterprise</div>
+                        <div class="tier-price">Custom<small></small></div>
+                        <div class="tier-budget">Ad spend: $7,500+/month</div>
+                        <ul class="tier-features">
+                            <li><i class="ph ph-check"></i> White-glove service</li>
+                            <li><i class="ph ph-check"></i> Dedicated account manager</li>
+                            <li><i class="ph ph-check"></i> Multi-channel expansion (Display, YouTube, LSAs)</li>
+                            <li><i class="ph ph-check"></i> Custom reporting dashboard</li>
+                            <li><i class="ph ph-check"></i> Pricing: 15% of ad spend</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="background: #f8f9fa; border-radius: 12px; padding: 30px; margin-top: 40px; max-width: 800px; margin-left: auto; margin-right: auto; text-align: center;">
+                    <h4 style="margin-bottom: 15px; color: var(--primary-blue);">Not Sure Which Tier Is Right?</h4>
+                    <p style="margin-bottom: 20px; color: #555;">We'll recommend the best fit during your strategy call based on your industry, competition in Houston/Katy, and growth goals. Most service businesses see best results starting at the <strong>Growth tier ($1,500-$3,500/month ad spend)</strong>.</p>
+                    <a href="https://www.poppymarketingandconsulting.com/booking-calendar/discovery-consultation" class="btn btn-primary">
+                        <i class="ph ph-calendar-check"></i>
+                        Schedule Free Strategy Call
+                    </a>
+                </div>
+            </div>
+
+            <!-- Add-On Services -->
+            <div style="margin-top: 80px;">
+                <h3 style="text-align: center; margin-bottom: 40px; font-size: 28px;">Additional Services</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto;">
+                    <div style="background: white; padding: 30px; border-radius: 16px; border: 2px solid #e9ecef;">
+                        <h4 style="color: var(--primary-blue); margin-bottom: 10px;">Additional Landing Pages</h4>
+                        <div style="font-size: 32px; font-weight: 700; color: var(--dark-gray); margin-bottom: 10px;">$500 <small style="font-size: 16px; font-weight: 400;">each</small></div>
+                        <p style="font-size: 14px; color: #666; margin-bottom: 15px;">Need a separate page for different services or locations? We'll build additional high-converting pages.</p>
+                        <div style="font-size: 13px; color: var(--medium-gray); background: var(--light-gray); padding: 10px; border-radius: 6px;">
+                            💰 <strong>Bundle deal:</strong> $400/page when ordered with initial setup
+                        </div>
+                    </div>
+
+                    <div style="background: white; padding: 30px; border-radius: 16px; border: 2px solid #e9ecef;">
+                        <h4 style="color: var(--primary-blue); margin-bottom: 10px;">Landing Page Optimization</h4>
+                        <div style="font-size: 32px; font-weight: 700; color: var(--dark-gray); margin-bottom: 10px;">$400 <small style="font-size: 16px; font-weight: 400;">/month</small></div>
+                        <p style="font-size: 14px; color: #666; margin-bottom: 15px;">Monthly A/B test of headlines, CTAs, or form length to increase conversion rates 20-50%.</p>
+                        <div style="font-size: 13px; color: var(--medium-gray); background: var(--light-gray); padding: 10px; border-radius: 6px;">
+                            📊 Requires min. 100 conversions/month for statistical significance
+                        </div>
+                    </div>
+
+                    <div style="background: white; padding: 30px; border-radius: 16px; border: 2px solid #e9ecef;">
+                        <h4 style="color: var(--primary-blue); margin-bottom: 10px;">Conversion Tracking Audit</h4>
+                        <div style="font-size: 32px; font-weight: 700; color: var(--dark-gray); margin-bottom: 10px;">$800 <small style="font-size: 16px; font-weight: 400;">one-time</small></div>
+                        <p style="font-size: 14px; color: #666; margin-bottom: 15px;">Already running Google Ads? We'll audit your tracking setup, fix what's broken, and show you what you're missing.</p>
+                        <div style="font-size: 13px; color: var(--medium-gray); background: var(--light-gray); padding: 10px; border-radius: 6px;">
+                            ⚠️ 60% of accounts have broken tracking (and don't know it)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Common Questions</h2>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What's the minimum ad spend required?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        The minimum is <strong>$600/month</strong> (paid directly to Google, not to us). However, for most competitive industries in Houston, we recommend budgeting <strong>$1,500-$3,500/month</strong> to get faster data and more leads. Think of it this way: if you close just 1-2 deals per month, your ad spend pays for itself many times over.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Why does your management fee scale with ad spend?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Simple: <strong>bigger budgets require more work.</strong> A client spending $600/month generates ~20 clicks/day to analyze. A client spending $6,000/month generates ~200 clicks/day. That's 10x the data to manage, optimize, and report on. We also have more at stake—higher ad spend means more leads, which means your business grows faster, which means our optimization work becomes more valuable. Our fee structure ensures you get the attention your account deserves.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do I own the landing page and ads?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <strong>Yes. You own everything.</strong> The landing page copy, design files, and Google Ads account are yours. Unlike agencies that hold your assets hostage, we believe you should own what you pay for. If you decide to leave, you keep everything and can take it to another agency or manage it yourself.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How fast can we go live?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Once we complete your strategy call and get your approval, we can typically have your landing page built and ads live within <strong>48-72 hours</strong>. Most agencies take 2-3 weeks. We move fast because we know every day you wait is a day your competitors are getting leads instead of you.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        I serve clients outside Houston. Can you still help?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely. While we're based in Katy and specialize in the Houston market, Google Ads works anywhere. We can target any city, zip code, or state in the US. If you're a Houston-based business serving national clients (consultants, coaches, online services), we've got you covered.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What if I'm already running Google Ads?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Great! We offer a <strong>$800 Conversion Tracking Audit</strong> where we analyze your existing setup, identify what's broken (60% of accounts have tracking issues), and show you exactly what needs to be fixed. From there, we can either fix it for you or take over management entirely. Book a strategy call and we'll take a quick look at your account for free.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Are there any long-term contracts?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <strong>No.</strong> The $2,500 launch package is a one-time payment. After that, monthly management is month-to-month. You can cancel anytime with 30 days' notice. We don't trap clients in contracts. If we're not delivering results, you shouldn't be forced to stay.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What kind of results should I expect?
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Here's the honest truth: <strong>results depend on your industry, competition, and how much you're spending.</strong> We can't guarantee a specific number of leads because every market is different. What we CAN guarantee is that we'll optimize your campaigns daily, cut wasted spend immediately, and report transparently every week. Most clients start seeing qualified leads within the first 7-14 days. By Month 2-3, once Google's algorithm learns your ideal customer, lead flow becomes more consistent.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Stop Guessing and Start Growing?</h2>
+            <p>Book a free 30-minute strategy call. We'll review your business, analyze your Houston market, and show you exactly what a Google Ads campaign would look like for you—no pressure, no sales pitch.</p>
+            <a href="https://www.poppymarketingandconsulting.com/booking-calendar/discovery-consultation" class="btn btn-primary" style="background: white; color: var(--primary-blue); box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+                <i class="ph ph-calendar-check"></i>
+                Schedule Your Free Strategy Call
+            </a>
+            <p style="margin-top: 20px; font-size: 16px; opacity: 0.9;">Or call us directly: <strong>(941) 777-4933</strong></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>Poppy Marketing & Consulting</h3>
+            <p>Based in Katy, TX | Serving the Greater Houston Area</p>
+            <p style="opacity: 0.6; font-size: 14px; margin-top: 20px;">© 2025 Poppy Marketing & Consulting LLC</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Logic
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const wasActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                if (!wasActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
